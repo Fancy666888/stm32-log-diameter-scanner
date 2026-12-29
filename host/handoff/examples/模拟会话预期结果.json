@@ -1,0 +1,15 @@
+{
+  "mode": "SIMULATION",
+  "session": 1001,
+  "scan_id": 1,
+  "points": 36,
+  "repeats": 1,
+  "closure": 1,
+  "expected_rows": 296,
+  "length_mm": 120.0,
+  "board_origin_mm": 25.0,
+  "true_circle_diameter_mm": 40.0,
+  "expected_fitted_diameter_mm": 40.0,
+  "expected_polygon_diameter_mm": 39.89848658874767,
+  "note": "36点多边形面积有离散误差；无噪声模拟不代表实物精度。"
+}

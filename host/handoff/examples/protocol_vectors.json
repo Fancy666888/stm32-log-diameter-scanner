@@ -1,0 +1,17 @@
+{
+  "algorithm": "CRC-16/CCITT-FALSE",
+  "check_input_ascii": "123456789",
+  "check_crc_hex": "29B1",
+  "independent_frame_vectors": {
+    "HELLO": "@LOG,1,1001,1,HELLO*0EAE\r\n",
+    "HELLO_OK": "@LOG,1,1001,1,HELLO_OK,1,LOG_SIM_01,0.1.0,255,144,5,1*2C6C\r\n",
+    "START": "@LOG,1,1001,3,START,1,72,3,200,200,6000,1,NOW*FB8A\r\n",
+    "ACK_START": "@LOG,1,1001,3,ACK,3,START*2E38\r\n",
+    "DATA": "@LOG,1,1001,4,DATA,1,0,0,0,0,400,0,0,50,0,0*FD2C\r\n",
+    "DACK": "@LOG,1,1001,4,DACK,1,0,4*8DF0\r\n",
+    "INVALID_DATA": "@LOG,1,1001,5,DATA,1,1,0,0,1,600,0,0,-1,2,65535*4B99\r\n",
+    "STOP": "@LOG,1,1001,5,STOP,1*E25B\r\n",
+    "END": "@LOG,1,1001,300,END,1,COMPLETE,1752,1752,370000,NONE,72*9B0A\r\n",
+    "EACK": "@LOG,1,1001,1800,EACK,1,300*ED28\r\n"
+  }
+}

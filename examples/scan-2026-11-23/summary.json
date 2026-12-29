@@ -1,0 +1,201 @@
+{
+  "mode": "REAL",
+  "completion": "COMPLETE",
+  "transfer_complete": true,
+  "result_valid": false,
+  "units": {
+    "length": "mm",
+    "area": "mm2",
+    "volume": "mm3"
+  },
+  "length_mm": 100.0,
+  "measured_span_mm": 59.150000000000006,
+  "left_estimated_mm": 25.0,
+  "right_estimated_mm": 15.849999999999994,
+  "end_assumption": "两端未测区域以最近截面恒定延伸；非检尺标准、非去皮尺寸",
+  "v_sample_mm3": null,
+  "d_sample_mm": null,
+  "v_est_mm3": null,
+  "d_eq_mm": null,
+  "sections": [
+    {
+      "ch": 0,
+      "z": 25.0,
+      "area_mm2": 3385.3189628339865,
+      "d_area_mm": 65.65304238968714,
+      "d_fit_mm": 65.74798286532342,
+      "cx_mm": 1.174396386591518,
+      "cy_mm": -0.9230887638021841,
+      "fit_rms_mm": 1.2471941670464473,
+      "valid_bins": 72,
+      "total_bins": 72,
+      "interpolated_bins": 0,
+      "closure_error_mm": 0.0,
+      "quality": "FULL",
+      "errors": []
+    },
+    {
+      "ch": 1,
+      "z": 33.45,
+      "area_mm2": null,
+      "d_area_mm": null,
+      "d_fit_mm": null,
+      "cx_mm": null,
+      "cy_mm": null,
+      "fit_rms_mm": null,
+      "valid_bins": 0,
+      "total_bins": 72,
+      "interpolated_bins": 0,
+      "closure_error_mm": null,
+      "quality": "INVALID",
+      "errors": [
+        "缺少有效起点或闭合组",
+        "缺失角度不能按孤立插值规则修复"
+      ]
+    },
+    {
+      "ch": 2,
+      "z": 41.9,
+      "area_mm2": 2552.2263970573217,
+      "d_area_mm": 57.00522411016669,
+      "d_fit_mm": 57.320555922293785,
+      "cx_mm": 0.05807862912438881,
+      "cy_mm": -0.6198947142596154,
+      "fit_rms_mm": 6.582773025872891,
+      "valid_bins": 72,
+      "total_bins": 72,
+      "interpolated_bins": 0,
+      "closure_error_mm": 21.0,
+      "quality": "PARTIAL",
+      "errors": [
+        "闭合距离超差"
+      ]
+    },
+    {
+      "ch": 3,
+      "z": 50.35,
+      "area_mm2": 3325.6866601125066,
+      "d_area_mm": 65.07223500889954,
+      "d_fit_mm": 65.17616610578656,
+      "cx_mm": 0.669895463187045,
+      "cy_mm": -0.4040281314823515,
+      "fit_rms_mm": 2.332660011421658,
+      "valid_bins": 72,
+      "total_bins": 72,
+      "interpolated_bins": 0,
+      "closure_error_mm": 6.0,
+      "quality": "PARTIAL",
+      "errors": [
+        "闭合距离超差"
+      ]
+    },
+    {
+      "ch": 4,
+      "z": 58.8,
+      "area_mm2": 3128.2705293966637,
+      "d_area_mm": 63.1113123350912,
+      "d_fit_mm": 63.19468757411313,
+      "cx_mm": 0.48282471855011516,
+      "cy_mm": -1.121235663519192,
+      "fit_rms_mm": 1.4386085149815742,
+      "valid_bins": 72,
+      "total_bins": 72,
+      "interpolated_bins": 0,
+      "closure_error_mm": 3.0,
+      "quality": "PARTIAL",
+      "errors": [
+        "闭合距离超差"
+      ]
+    },
+    {
+      "ch": 5,
+      "z": 67.25,
+      "area_mm2": 3139.520512922838,
+      "d_area_mm": 63.224691921436666,
+      "d_fit_mm": 63.30406906662497,
+      "cx_mm": 0.4222255931002207,
+      "cy_mm": -1.8506185026856876,
+      "fit_rms_mm": 1.1453648374520238,
+      "valid_bins": 72,
+      "total_bins": 72,
+      "interpolated_bins": 0,
+      "closure_error_mm": 5.0,
+      "quality": "PARTIAL",
+      "errors": [
+        "闭合距离超差"
+      ]
+    },
+    {
+      "ch": 6,
+      "z": 75.7,
+      "area_mm2": 2760.799201894938,
+      "d_area_mm": 59.288773970507364,
+      "d_fit_mm": 59.37895108489626,
+      "cx_mm": 0.13147819387697307,
+      "cy_mm": -1.1528234095644898,
+      "fit_rms_mm": 1.523346190650724,
+      "valid_bins": 72,
+      "total_bins": 72,
+      "interpolated_bins": 0,
+      "closure_error_mm": 2.0,
+      "quality": "FULL",
+      "errors": []
+    },
+    {
+      "ch": 7,
+      "z": 84.15,
+      "area_mm2": null,
+      "d_area_mm": null,
+      "d_fit_mm": null,
+      "cx_mm": null,
+      "cy_mm": null,
+      "fit_rms_mm": null,
+      "valid_bins": 0,
+      "total_bins": 72,
+      "interpolated_bins": 0,
+      "closure_error_mm": null,
+      "quality": "INVALID",
+      "errors": [
+        "缺少有效起点或闭合组",
+        "缺失角度不能按孤立插值规则修复"
+      ]
+    }
+  ],
+  "algorithm": {
+    "angle_tolerance_mdeg": 500,
+    "spread_tolerance_mdeg": 300,
+    "closure_tolerance_mm": 2.0,
+    "min_valid_ratio": 0.9,
+    "max_interpolation_gap_deg": 20.0
+  },
+  "interpolation_sources": [],
+  "preview_status": "桌面界面截图，模型比例为mm；端部估计按界面选择",
+  "trial_only": true,
+  "disabled_channels": [
+    1,
+    7
+  ],
+  "measurement_notice": "按实际有效数据重建，缺失通道/角度保留缺口，精度未验证，整根结果仅作估算",
+  "estimated_calibration_channels": [
+    1
+  ],
+  "calibration_notice": "CH1标定偏差取CH0/CH2平均，仅为禁用通道占位；不生成CH1实测读数",
+  "trial_flow_passed": true,
+  "trial_d_eq_mm": 62.358144274500845,
+  "trial_v_est_mm3": 305405.07270910195,
+  "trial_axial_assumption": "联调估算：缺失角度用已收到点围成多边形估面积；缺失轴向截面按相邻可用面积线性积分；缺口不造实测点",
+  "trial_reconstruction_available": true,
+  "available_channels": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "unavailable_channels": [
+    1,
+    7
+  ],
+  "reconstructed_point_count": 432
+}

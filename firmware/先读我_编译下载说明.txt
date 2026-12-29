@@ -1,0 +1,22 @@
+﻿主控板程序 1.1.3-PARTIAL（原Keil工程源码包）
+
+1. 完整解压，打开 VL53L0X_PARTIAL_TRIAL.uvprojx。
+2. 目标选择 VL53L0X_PARTIAL_TRIAL，使用 Keil MDK-ARM / Arm Compiler 6。
+   本机验证版本：Keil Arm Compiler 6.24；STM32F1xx_DFP 2.2.0。
+   如提示缺少编译器或芯片包，在Keil中安装并选择相应版本。
+3. 先点 Rebuild（重新编译），再由操作者通过已连接的下载器点 Download。
+   新输出为 ObjectsPartial/VL53L0X_PARTIAL_TRIAL.hex。
+   包内 Firmware/LOG_V1_1.1.3_PARTIAL_KEYS_R2_115200.hex 是已核验的同版HEX。
+4. 接上位机后，固件应识别为 1.1.3-PARTIAL。串口115200、8N1。
+
+功能和接口：
+- PA0为开始键，PA1为停止键；按下低电平，20ms消抖，停止优先。
+- 开始前，上位机选择“设备实体键”，点击“进入待命”，然后按PA0。
+- 仍支持立即开始；上电不会自动扫描，长按开始键不会重复启动。
+- 每路采样次数由上位机START下发，支持1/2/3/5，更新上位机默认2次。
+- 电脑串口 USART1：PA9/TX、PA10/RX；电机 USART3：PB10/TX、PB11/RX，共地。
+- 原LOG V1 CRC、seq、DATA停等、DACK/EACK、END完整性和电机反馈保持不变。
+
+Source、ThirdParty、启动文件及链接配置均来自现有原工程，附有许可、校验清单和构建记录。
+第二路均值补齐在上位机中完成，原始固件仍按实际传感器数据和状态上报。
+本包没有替你烧录，烧录后的按键、电机和实际测量需现场验证。

@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "calibration_id": "SIM_ONLY_001",
+  "verified": false,
+  "created_utc": "2026-10-15T00:00:00Z",
+  "notes": "仅模拟；H、间距及距离范围不是实测值，禁止直接用于真实测量。",
+  "channels": [
+    {
+      "ch": 0,
+      "H_mm": 70.0,
+      "offset_mm": 0.0,
+      "axial_offset_mm": 0.0,
+      "validated_min_mm": 20.0,
+      "validated_max_mm": 100.0
+    },
+    {
+      "ch": 1,
+      "H_mm": 70.0,
+      "offset_mm": 0.0,
+      "axial_offset_mm": 10.0,
+      "validated_min_mm": 20.0,
+      "validated_max_mm": 100.0
+    },
+    {
+      "ch": 2,
+      "H_mm": 70.0,
+      "offset_mm": 0.0,
+      "axial_offset_mm": 20.0,
+      "validated_min_mm": 20.0,
+      "validated_max_mm": 100.0
+    },
+    {
+      "ch": 3,
+      "H_mm": 70.0,
+      "offset_mm": 0.0,
+      "axial_offset_mm": 30.0,
+      "validated_min_mm": 20.0,
+      "validated_max_mm": 100.0
+    },
+    {
+      "ch": 4,
+      "H_mm": 70.0,
+      "offset_mm": 0.0,
+      "axial_offset_mm": 40.0,
+      "validated_min_mm": 20.0,
+      "validated_max_mm": 100.0
+    },
+    {
+      "ch": 5,
+      "H_mm": 70.0,
+      "offset_mm": 0.0,
+      "axial_offset_mm": 50.0,
+      "validated_min_mm": 20.0,
+      "validated_max_mm": 100.0
+    },
+    {
+      "ch": 6,
+      "H_mm": 70.0,
+      "offset_mm": 0.0,
+      "axial_offset_mm": 60.0,
+      "validated_min_mm": 20.0,
+      "validated_max_mm": 100.0
+    },
+    {
+      "ch": 7,
+      "H_mm": 70.0,
+      "offset_mm": 0.0,
+      "axial_offset_mm": 70.0,
+      "validated_min_mm": 20.0,
+      "validated_max_mm": 100.0
+    }
+  ]
+}

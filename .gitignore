@@ -1,0 +1,35 @@
+# Python / generated files
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.tmp/
+results/
+acceptance/
+logs/
+*.log
+build/
+dist/
+.package_build/
+.runtime-tmp/
+# Keil build outputs / IDE local state
+Objects/
+Listings/
+*.uvguix.*
+*.uvoptx
+*.axf
+*.o
+*.obj
+*.d
+*.map
+*.hex
+*.bin
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.env
+.env.*
